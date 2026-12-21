@@ -3,7 +3,7 @@
 
 package:
   name: r-rio
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6b850b1790e32a088b8a0221fcb3390e17fa292a8dc0abf2461b7dc2fbe22187
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
